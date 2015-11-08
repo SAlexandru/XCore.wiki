@@ -1,5 +1,11 @@
 ###XCore - A Tool for Software Analysis Tool Development
 
+**Structure**
+
+* XCore - the actual tool
+* ExampleTool - a demo tool developed using XCore
+* XCoreView - an Eclipse plugin that ca be used by tool for user interaction
+
 **Install**
 
 * Requirements: Java 1.8, Eclipse Mars
