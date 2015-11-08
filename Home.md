@@ -2,8 +2,8 @@
 
 **Install**
 
-* Requirements:
-Java 1.8, Eclipse Mars
+* Requirements: Java 1.8, Eclipse Mars
+
 * Procedure: 
 
 **Tutorial**
