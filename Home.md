@@ -14,6 +14,4 @@
 
 **Tutorials**
 
-* [Tutorial 1](https://github.com/SAlexandru/XCore/wiki/Tutorial-1-:-Basic-Usage)
-
-Learn the basic usage of XCore.
+* [Tutorial 1](https://github.com/SAlexandru/XCore/wiki/Tutorial-1-:-Basic-Usage) - learn the basic usage of XCore
