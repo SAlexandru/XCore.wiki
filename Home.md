@@ -12,6 +12,6 @@
 
 * Procedure: simply copy XCore_version.jar (from _XCore/deploy/plugins/_) and drop it into the _dropins_ folder corresponding to Eclipse installation folder
 
-**Tutorial 1**
+[**Tutorial 1**](https://github.com/SAlexandru/XCore/wiki/Tutorial-1-:-Basic-Usage)
 
 Learn the basic usage of XCore.
