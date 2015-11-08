@@ -1,6 +1,6 @@
 ###XCore - A Tool for Software Analysis Tool Development
 
-**Structure**
+**Repository structure**
 
 * XCore - the actual tool
 * ExampleTool - a demo tool developed using XCore
