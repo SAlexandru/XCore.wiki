@@ -4,7 +4,7 @@
 
 * XCore - the actual tool
 * ExampleTool - a demo tool developed using XCore
-* XCoreView - an Eclipse plugin that ca be used by tool for user interaction
+* XCoreView - an Eclipse plugin that can be used by other tools for user interaction purposes
 
 **Install**
 
