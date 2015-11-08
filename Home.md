@@ -1,1 +1,5 @@
-###XCore - A tool for software analysis tool development
+#XCore - A Tool for Software Analysis Tool Development
+
+**Install**
+
+**Tutorial**
