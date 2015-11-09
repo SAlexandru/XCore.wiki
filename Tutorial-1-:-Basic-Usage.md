@@ -8,8 +8,9 @@ In this tutorial the tool will be an Eclipse plugin. We emphasize that this is n
 
 **Step 1**
 
-Install XCore in Eclipse. This is very easy to do (see the main [XCore wiki page](https://github.com/SAlexandru/XCore/wiki))
+Install XCore in Eclipse. This is very easy to do (see the main [XCore wiki page](https://github.com/SAlexandru/XCore/wiki)). For the purpose of this tutorial, please also create a new empty workspace (not to have unanticipated dependencies) and import the XCoreView project into this workspace. The project contains an Eclipse plugin that we built for easy user interaction. Again, it is not mandatory to be used (we simply make use of it in this tutorial). That is why we do not ask to install it your Eclipse instance.
 
+**Step 1**
 
 
 *To be continued*
