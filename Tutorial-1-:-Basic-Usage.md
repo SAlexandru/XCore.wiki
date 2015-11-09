@@ -40,7 +40,7 @@ XCore helps building tools but it does not provide any support for source code m
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/3_1.png)
 
-
+**Step 4** - Implement the first metric (or, more general, a property computer)
 
 
 *To be continued*
