@@ -12,5 +12,6 @@ Install XCore in Eclipse. This is very easy to do (see the main [XCore wiki page
 
 **Step 2**
 
+In your workspace, create an _Plug-in Project_ named _TutorialOne_.
 
 *To be continued*
