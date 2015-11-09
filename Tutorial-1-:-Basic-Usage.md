@@ -16,7 +16,7 @@ In your workspace, create a _Plug-in Project_ named _TutorialOne_. Create a _lib
 
 Next, add this jar as a library of the _TutorialOne_ project (via Project Properties/Java Build Path/Libraries). Additionally, the library must be also available to this plug-in at runtime. Consequently, add it to the plug-in classpath (via MANIFEST.MF/Runtime/Classpath).
 
-[Build library](https://github.com/SAlexandru/XCore/tree/master/Docs/Tutorial/One/2_1.png)
+![](https://github.com/SAlexandru/XCore/tree/master/Docs/Tutorial/One/2_1.png)
 
 After that, make sure to disable the automatic project building (uncheck the Project/Build Automatically menu item). This is required because XCore does not permit incremental building of a project (you will see later why).
 
