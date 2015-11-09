@@ -12,6 +12,12 @@ Install XCore in Eclipse. This is very easy to do (see the main [XCore wiki page
 
 **Step 2**
 
-In your workspace, create a _Plug-in Project_ named _TutorialOne_. Create a _lib_ folder in this project and copy the XCoreInterfaces_version.jar in it. The original file can be found in the _XCore/deploy/lib/_ folder.
+In your workspace, create a _Plug-in Project_ named _TutorialOne_. Create a _lib_ folder in this project and copy the XCoreInterfaces_version.jar in it. The original file can be found in the _XCore/deploy/lib/_ folder. 
+
+Next, add this jar as a library of the _TutorialOne_ project (via Project Properties/Java Build Path/Libraries). Additionally, the library must be also available to this plug-in at runtime. Consequently, add it to the plug-in classpath (via MANIFEST.MF/Runtime/Classpath).
+
+
+
+
 
 *To be continued*
