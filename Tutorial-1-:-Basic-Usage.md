@@ -16,8 +16,8 @@ In your workspace, create a _Plug-in Project_ named _TutorialOne_. Create a _lib
 
 Next, add this jar as a library of the _TutorialOne_ project (via Project Properties/Java Build Path/Libraries). Additionally, the library must be also available to this plug-in at runtime. Consequently, add it to the plug-in classpath (via MANIFEST.MF/Runtime/Classpath).
 
+After that, make sure to disable the automatic project building (uncheck the Project/Build Automatically menu item). This is required because XCore does not permit incremental building of a project (you will see later why).
 
-
-
+Next, make sure that XCore annotation processor is enabled for _TutorialOne_ project (via Project Properties/Java Compiler/Annotation Processing/Factory Path) and rename the generated source directory into _metamodel_ (via Project Properties/Java Compiler/Annotation Processing).
 
 *To be continued*
