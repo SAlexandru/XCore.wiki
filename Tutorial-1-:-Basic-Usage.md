@@ -24,6 +24,15 @@ Additionally, the library must be also available to this plug-in at runtime. Con
 
 After that, make sure to disable the automatic project building (uncheck the Project/Build Automatically menu item). This is required because XCore does not permit incremental building of a project (you will see later why).
 
-Next, make sure that XCore annotation processor is enabled for _TutorialOne_ project (via Project Properties/Java Compiler/Annotation Processing/Factory Path) and rename the generated source directory into _metamodel_ (via Project Properties/Java Compiler/Annotation Processing).
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_3.png)
+
+Next, make sure that XCore annotation processor is enabled for _TutorialOne_ project (via Project Properties/Java Compiler/Annotation Processing/Factory Path).
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_4.png)
+
+For clarity, please also rename the generated source directory into _metamodel_ (via Project Properties/Java Compiler/Annotation Processing).
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_5.png)
+
 
 *To be continued*
