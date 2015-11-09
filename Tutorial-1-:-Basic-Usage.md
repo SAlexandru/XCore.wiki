@@ -6,11 +6,11 @@ XCore is a tool helping in the development of software analysis tools. In this t
 
 In this tutorial the tool will be an Eclipse plugin. We emphasize that this is not mandatory: in general, the tool can be independent of Eclipse. The single requirement is to develop the tool in the Eclipse IDE because XCore is deployed as an Eclipse plugin (at least at this moment).
 
-**Step 1**
+**Step 1** - Start
 
 Install XCore in Eclipse. This is very easy to do (see the main [XCore wiki page](https://github.com/SAlexandru/XCore/wiki)). For the purpose of this tutorial, please also create a new empty workspace (not to have unanticipated dependencies) and import the XCoreView project into this workspace. The project contains an Eclipse plugin that we built for easy user interaction. Again, in general, it is not mandatory to be used (we simply make use of it in this tutorial). That is why we do not ask to install it in your Eclipse instance.
 
-**Step 2**
+**Step 2** - General actions
 
 In your workspace, create a _Plug-in Project_ named _TutorialOne_. Create a _lib_ folder in this project and copy the XCoreInterfaces_version.jar in it. The original file can be found in the _XCore/deploy/lib/_ folder. 
 
@@ -34,5 +34,6 @@ For clarity, please also rename the generated source directory into _metamodel_ 
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_5.png)
 
+**Step 3** - Tool specific configurations
 
 *To be continued*
