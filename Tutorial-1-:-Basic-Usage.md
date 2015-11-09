@@ -36,4 +36,11 @@ For clarity, please also rename the generated source directory into _metamodel_ 
 
 **Step 3** - Tool specific configurations
 
+XCore helps building tools but it does not provide any support for source code manipulation (because it is not its purpose). Since we must compute some metrics for Java code we need a way to be able to analyze/manipulate/parse Java source code. For this purpose we will use JDT subsystem of Eclipse. In order to be able to access it from our tool, we must declare dependencies to it (more precisely to org.eclipse.jdt.core) via MANIFEST.MS/Dependencies. Additionally, our tool will also use the Insider plugin (also named XCoreView). Thus, we must also declare a dependency to it in the same way as in the case of JDT.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/3_1.png)
+
+
+
+
 *To be continued*
