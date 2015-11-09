@@ -8,7 +8,7 @@ In this tutorial the tool will be an Eclipse plugin. We emphasize that this is n
 
 **Step 1**
 
-Install XCore in Eclipse. This is very easy to do (see the main [XCore Wiki page](https://github.com/SAlexandru/XCore/wiki))
+Install XCore in Eclipse. This is very easy to do (see the main [XCore wiki page](https://github.com/SAlexandru/XCore/wiki))
 
 
 
