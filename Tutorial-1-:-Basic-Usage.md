@@ -59,4 +59,10 @@ Thus, implementing the metric becomes a trivial task (IMethod provides a method 
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_4.png)
 
+**Step 5** - Another property
+
+A property computer can do many other things not only compute metrics. For instance, in the figure below we show how we added the ToString property to our MMethod. It computes the simple name of the modeled method form the investigated system in the form of a String. Please note that this type Eclipse will find the MMethod meta-type :).
+
+
+
 *To be continued*
