@@ -67,6 +67,6 @@ Note: Please preserve the name of the property exactly because, in this particul
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/5_1.png)
 
-
+**Step 6** - Your fist group builder
 
 *To be continued*
