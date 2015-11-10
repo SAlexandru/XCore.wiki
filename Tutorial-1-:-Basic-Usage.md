@@ -54,4 +54,9 @@ As we already mentioned, XCore does not provide support for code manipulation be
  
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_3.png)
 
+Next, we can access programmatically the underlying object of an MMethod via the _getUnderlyingObject_ method.
+Thus, implementing the metric becomes a trivial task (IMethod provides a method to determin the number of arguments of the modeled method). Last, but not least, do not forget to document you metric via a document comment attached to the declared class. Clean and rebuild your project.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_4.png)
+
 *To be continued*
