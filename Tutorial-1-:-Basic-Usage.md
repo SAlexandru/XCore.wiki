@@ -50,7 +50,8 @@ Simply clean the project and rebuild it entirely (you can select the _Start a bu
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_2.png)
 
-
+As we already mentioned, XCore does not provide support for code manipulation because it is not its purpose. However, it provides support to implement the metric on whatever source code manipulation library you want. In this tutorial, we will use JDT and we will specify that an MMethod hides in the background an IMethod entity from the JDT meta-model. Simply go in _Project Properties/XCore_ and specify that as in the figure below. Next, clean and rebuild the entire project.
  
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_3.png)
 
 *To be continued*
