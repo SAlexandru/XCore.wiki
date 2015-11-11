@@ -87,7 +87,7 @@ In our concrete case, to get a reference to the _MMethod_ object associated to a
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_3.png)
 
-**Step 7** - Implement the remaining metrics
+**Step 7** - Implement the remaining metric
 
 Now, we can implement the second metric we planed from the beginning. In the _classes_ package create the _AvgNoOfArgumentInMethods_ and annotate it with the _@PropertyComputer_ annotation. It will also have to implement the _IPropertyComputer_ interface. The type of the property will be a Double while the property will be associated to the _MClass_ meta-type.
 
