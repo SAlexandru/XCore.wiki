@@ -69,4 +69,10 @@ Note: Please preserve the name of the property exactly because, in this particul
 
 **Step 6** - Your fist group builder
 
+At this point, we can easily observe that we already implemented one of the metrics we intend to implement in this tutorial: the number of arguments for each method from the analyzed system. The metric has been attached to an _MMethod_ meta-type, an object of this kind representing a method from the system under analysis.
+
+It is easy to understand that in a similar manner, we need an _MClass_ meta-type to represent each class from the system under investigation and to attache to it the second metric we planned to implement. However, it would also be useful to be able to compute for each _MClass_  the group of all _MMethod_ representing all the methods declared in that particular class. For this purpose, we will define an _GroupBuilder_.
+
+First, create a package named _classes_ in the _TutorialOne_ project. In this package create a class _MethodGroup_ and annotate it with _@GroupBuilder_ annotation.
+ 
 *To be continued*
