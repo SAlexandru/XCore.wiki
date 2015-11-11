@@ -87,4 +87,22 @@ In our concrete case, to get a reference to the _MMethod_ object associated to a
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_3.png)
 
+**Step 7** - Implement the remaining metrics
+
+Now, we can implement the second metric we planed from the beginning. In the _classes_ package create the _AvgNoOfArgumentInMethods_ and annotate it with the _@PropertyComputer_ annotation. It will also have to implement the _IPropertyComputer_ interface. The type of the property will be a Double while the property will be associated to the _MClass_ meta-type.
+
+It is important to mention that in order to implement this metric *we reuse the previously defined analyses*. In other words please note that *the interface of an _MClass_ provides a method named _methodGroup_* that returns the group of all _MMethod_ entities associated to the _MClass_. The implementation of this operation is based on the  previously implemented _MethodGroup_ class.
+
+Similarly, please note that *the interface of an _MMethod_ provides a method named _noOfArguments_. As can be seen in the following feature, Eclipse is also able to find that method and, additionally, it also display to the developer the documentation associated to the implementation of the _NoOfArguments_ property computer :).
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_1.png)
+
+The final implementation of the metric is displayed in the following figure.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_2.png)
+
+For user interaction reasons, we also implement the ToString property for an MClass object. The corresponding code is presented below.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_3.png)
+
 *To be continued*
