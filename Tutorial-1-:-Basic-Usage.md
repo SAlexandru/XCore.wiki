@@ -83,7 +83,7 @@ Next, go in _Project Properties/XCore_ and define the meta-type based on which w
 
 Next, we can start implementing the group. We simply get all the _IMethod_ objects from the _IType_ associated to the current _MClass_ and we "transform" them into _MMethod_ objects. To perform this "transformation", XCore automatically generates a singleton abstract factory. It can be accessed via the _Factory.getInstance()_ reference and it provides a _createMetaTypeName_ method for each XCore generated meta-type. Each of these create methods will take as argument a reference to the underlying object of the created entity.
 
-In our concrete case, to get a reference to the _MMethod_ object associated to an _IMethod_ we call the _createMMethod_ method of the factory and we pass to it as argument the reference to the _IMethod_ object. Below we present the code of the _MethodGroup_ group builder. Please also note that the actual result will be a _Group_ object that is also available in the XCore api.
+In our concrete case, to get a reference to the _MMethod_ object associated to an _IMethod_ we call the _createMMethod_ method of the factory and we pass to it as argument the reference to the _IMethod_ object. Below we present the code of the _MethodGroup_ group builder. Please also note that the actual result will be a _Group_ object whose implementation is also available in the XCore api.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_3.png)
 
