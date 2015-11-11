@@ -91,7 +91,7 @@ In our concrete case, to get a reference to the _MMethod_ object associated to a
 
 Now, we can implement the second metric we planed from the beginning. In the _classes_ package create the _AvgNoOfArgumentInMethods_ and annotate it with the _@PropertyComputer_ annotation. It will also have to implement the _IPropertyComputer_ interface. The type of the property will be Double while the property will be associated to the _MClass_ meta-type.
 
-It is important to mention that in order to implement this metric *we reuse the previously defined analyses*. In other words please note that *the interface of an _MClass_ provides a method named _methodGroup_* that returns the group of all _MMethod_ entities associated to the _MClass_. The implementation of this operation is based on the  previously implemented _MethodGroup_ class.
+It is important to mention that in order to implement this metric **we reuse the previously defined analyses**. In other words please note that *the interface of an _MClass_ provides a method named _methodGroup_* that returns the group of all _MMethod_ entities associated to the _MClass_. The implementation of this operation is based on the  previously implemented _MethodGroup_ class.
 
 Similarly, please note that *the interface of an _MMethod_ provides a method named _noOfArguments_. As can be seen in the following feature, Eclipse is also able to find that method and, additionally, it also display to the developer the documentation associated to the implementation of the _NoOfArguments_ property computer :).
 
