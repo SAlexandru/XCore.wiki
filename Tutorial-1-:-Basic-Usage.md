@@ -105,4 +105,8 @@ For user interaction reasons, we also implement the ToString property for an MCl
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_3.png)
 
+**Step 8** - Understanding what happens in the background and the advantages
+
+**Step 9** - Interacting with the user via the Insider plug-in
+
 *To be continued*
