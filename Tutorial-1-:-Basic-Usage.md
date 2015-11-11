@@ -101,7 +101,7 @@ The final implementation of the metric is displayed in the following figure.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_1.png)
 
-For user interaction reasons, we also implement the ToString property for an MClass object. The corresponding code is presented below.
+For user interaction reasons, we also implement the ToString property for an MClass object. The corresponding code is presented below. After implementing this property, clean and rebuild the entire project.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_3.png)
 
