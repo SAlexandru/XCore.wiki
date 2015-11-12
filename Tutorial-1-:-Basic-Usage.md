@@ -107,6 +107,18 @@ For user interaction reasons, we also implement the ToString property for an MCl
 
 **Step 8** - Understanding what happens in the background and the advantages
 
+The actions performed by XCore can be observed in the following figure. During project compilation, XCore captures all the properties, groups and meta-types representing entities characterizing the analyses performed by the tool. Next, it generates a meta-model (i.e. types and classes for the modeled entities) and associates the corresponding properties and groups to these meta-types.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/8_1.png)
+
+Now, you can start seeing at east some of the advantages:
+
+* The meta-model is automatically generated, freeing the developer of such repetitive actions
+
+* Analyses can be easily reused: you can build another analyses involving a meta-type based on its interface operations e.g., we build the average number of parameters at the class level reusing the number of arguments metric at the method level
+
+* XCore tries to preserve static typing, it tries to enable a compiler to detect errors in the usage of the meta-types, of their analyses, etc. e.g., i) by specifying the correspondence between the XCore meta-types and the underlying meta-types used to manipulate the source code, XCore generated a proper declaration for the return type of the _getUnderlyingObject_ ii) attaching an analysis to a meta-type, it ensures that an analysis is performed on the targeted type of entity from the investigated program
+ 
 **Step 9** - Interacting with the user via the Insider plug-in
 
 *To be continued*
