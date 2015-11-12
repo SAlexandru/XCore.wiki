@@ -133,7 +133,7 @@ In order to use your tool via _Insider_, add an _org.eclipse.ui.startup_ extensi
 The extension is used to automatically register _TutorialOne_ tool in the _Insider_ plugin when Eclipse starts.
 This registration is performed via the _ToolRegistration.getInstance().registerXEntityConverter_ method. 
 
-You will have to implement and provide as argument an object of _ToolRegistration.XEntityConverte_ type provided in _Insider_. In the implementation, you must implement the _convert_ method that is invoked by _Insider_ when it has to "convert" an _Object_ in the representation used by the tool e.g., to get the _MMethod_ corresponding to a JDT _IMethod_. In general, if a tool does not have a dedicated representation for a particular kind of object, _null_
+You will have to implement and provide as argument an object of _ToolRegistration.XEntityConverter_ type provided by _Insider_. In the implementation, you must define the _convert_ method that is invoked by _Insider_ when it has to "convert" an _Object_ in the representation used by the tool e.g., to get the _MMethod_ corresponding to a JDT _IMethod_. In general, if a tool does not have a dedicated representation for a particular kind of object, _null_
 is returned by the _convert_ method. Otherwise, the object prepared by the tool factory is returned.
 
 The code required to register _TutotialOne_ to _Insider_ is presented below. The _show_ method from the converter is not implemented and it is let as an exercise. In short, it will be invoked by _Insider_ when the user wants to see the given entity (and thus, an implementation specific action is required based in the used infrastructure for code manipulation).
