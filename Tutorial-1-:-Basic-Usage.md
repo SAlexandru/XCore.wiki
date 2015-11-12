@@ -111,9 +111,11 @@ The actions performed by XCore can be observed in the following figure. During p
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/8_1.png)
 
-Now, you can start seeing at east some of the advantages:
+Now, you can start seeing at least some of the advantages:
 
-* The meta-model is automatically generated, freeing the developer of such repetitive actions
+* The meta-model is automatically generated, freeing the developer of such repetitive implementation actions
+
+* The meta-model is easy to extend e.g., simply add other classes representing groups or properties and XCore will automatically attached them as an operation available on the corresponding meta-type
 
 * Analyses can be easily reused: you can build another analyses involving a meta-type based on its interface operations e.g., we build the average number of parameters at the class level reusing the number of arguments metric at the method level
 
