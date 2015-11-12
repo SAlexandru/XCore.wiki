@@ -157,3 +157,11 @@ In the _Package Explorer_ view, select the visual element corresponding to the _
 As an effect, the _Insider_ view must open and its table will contain exactly one row in which the _SomeClass_ entity is displayed.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_4.png)
+
+Right-click on this row and a pop-up menu will open, enabling you to navigate through the properties and groups corresponding to the type of that entity. In particular, you will probably be interested in seeing the values of the _AvgNoOfArgumentInMethods_. Select it as in the next figure.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_5.png)
+
+As a result, the value of the metric should be displayed. Using the pop-up menu you can navigate through the model by selecting groups associated to a particular entity. Enjoy.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_6.png)
