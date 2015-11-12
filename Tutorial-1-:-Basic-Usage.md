@@ -117,7 +117,7 @@ Now, you can start seeing at least some of the advantages:
 
 * The meta-model is easy to extend e.g., simply add other classes representing groups or properties and XCore will automatically attached them as an operation available on the corresponding meta-type
 
-* Analyses can be reused easily. You can build another analyses involving a meta-type based on its interface operations e.g., we build the average number of parameters at the class level reusing the number of arguments metric at the method level
+* Analyses can be reused easily. You can build other analyses involving a meta-type based on its interface operations e.g., we build the average number of parameters at the class level reusing the number of arguments metric at the method level
 
 * XCore tries to preserve static typing, it tries to enable a compiler to detect errors in the usage of the meta-types, of their analyses, etc. e.g., i) by specifying the correspondence between the XCore meta-types and the underlying meta-types used to manipulate the source code, XCore generated a proper declaration for the return type of the _getUnderlyingObject_ ii) attaching an analysis to a meta-type, it ensures that an analysis is performed on the targeted type of entity from the investigated program
  
