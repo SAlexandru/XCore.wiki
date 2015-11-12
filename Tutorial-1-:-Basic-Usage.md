@@ -141,3 +141,19 @@ The code required to register _TutotialOne_ to _Insider_ is presented below. The
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/9_2.png)
 
 **Step 10** - Run your tool
+
+Yes. You can now run the tool. Select the _TutorialOne_ project, right-click and select _Run As/Eclipse Appliction_ as in the following figure.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_1.png)
+
+A new Eclipse instance will start (probably with an empty workspace). In this "novel" Eclipse, create an _Eval_ project as in the figure below. We added to it a class named _SomeClass_ having one no-arg constructor and another method with one argument.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_2.png)
+
+In the _Package Explorer_ view, select the visual element corresponding to the _SomeClass_ class and right-click. The displayed pop-up menu must have an entry named _Browse in Insider_ as in the next figure. Click on that menu-item.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_3.png)
+
+As an effect, the _Insider_ view must open and its table will contain exactly one row in which the _SomeClass_ entity is displayed.
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_4.png)
