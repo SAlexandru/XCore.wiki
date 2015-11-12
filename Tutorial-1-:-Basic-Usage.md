@@ -107,7 +107,7 @@ For user interaction reasons, we also implement the ToString property for an MCl
 
 **Step 8** - Understanding what happens in the background and the advantages
 
-The actions performed by XCore can be observed in the following figure. During project compilation, XCore captures all the properties, groups and meta-types representing entities characterizing the analyses performed by the tool. Next, it generates a meta-model (i.e. types and classes for the modeled entities) and associates the corresponding properties and groups to these meta-types.
+The actions performed by XCore can be observed in the following figure. During project compilation, XCore captures all the properties, groups and meta-types representing entities involved in the analyses performed by the tool. Next, it generates a meta-model (i.e. types and classes for the modeled entities) and associates the corresponding properties and groups to these meta-types.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/8_1.png)
 
