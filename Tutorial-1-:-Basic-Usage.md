@@ -150,7 +150,7 @@ A new Eclipse instance will start (probably with an empty workspace). In this "n
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_2.png)
 
-In the _Package Explorer_ view, select the visual element corresponding to the _SomeClass_ class and right-click. The displayed pop-up menu must have an entry named _Browse in Insider_ as in the next figure. Click on that menu-item.
+In the _Package Explorer_ view, select the visual element corresponding to the _SomeClass_ class and right-click on it. The displayed pop-up menu must have an entry named _Browse in Insider_ as in the next figure. Click on that menu entry.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_3.png)
 
