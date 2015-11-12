@@ -154,7 +154,7 @@ In the _Package Explorer_ view, select the visual element corresponding to the _
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_3.png)
 
-As an effect, the _Insider_ view must open and its table will contain exactly one row in which the _SomeClass_ entity is displayed.
+As an effect, the _Insider_ view must open and its table will contain exactly one row in which the _SomeClass_ entity is displayed (together with the value of its ToString).
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_4.png)
 
