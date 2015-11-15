@@ -34,13 +34,13 @@ For clarity, please also rename the generated source directory into _metamodel_ 
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_5.png)
 
-**Step 3** - Tool specific configurations
+**Step 3 - Tool specific configurations**
 
 XCore helps building tools but it does not provide any support for source code manipulation (because it is not its purpose). Since we must compute some metrics for Java code we need a way to be able to analyze/manipulate/parse Java source code. For this purpose we will use JDT subsystem of Eclipse. In order to be able to access it from our tool, we must declare dependencies to it (more precisely to org.eclipse.jdt.core) via MANIFEST.MS/Dependencies. Additionally, our tool will also use the Insider plugin (also named XCoreView). Thus, we must also declare a dependency to it in the same way as in the case of JDT.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/3_1.png)
 
-**Step 4** - Implement the first metric (or, more general, a property computer)
+**Step 4 - Implement the first metric (or, more general, a property computer)**
 
 In project _TutorialOne_ create a package _methods_. In this package create a class named _NoOfArguments_ and annotate it with _@PropertyComputer_ provided by XCore. Using the Eclipse sugestions, add the coresponding import. Next, each property computer must implement the _IPropertyComputer_ interface that requires two type parameters: i) the first one specifies the type of the property (in this case Integer because our metric is an integer number) and ii) the second one specifies the type of the model entity to which this metric is associated. We will declare that this type is MMethod. Of course, this type does not exist in your project and Eclipse will emphasize the error. But do not hurry to declare the missing meta-type !
 
@@ -59,7 +59,7 @@ Thus, implementing the metric becomes a trivial task (IMethod provides a method 
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_4.png)
 
-**Step 5** - Another property
+**Step 5 - Another property**
 
 A property computer can do many other things not only compute metrics. For instance, in the figure below we show how we added the ToString property to our MMethod. It computes the simple name of the modeled method form the investigated system in the form of a String. Please note that this time Eclipse will find the MMethod meta-type :).
 
@@ -67,7 +67,7 @@ Note: Please preserve the name of the property exactly because, in this particul
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/5_1.png)
 
-**Step 6** - Your fist group builder
+**Step 6 - Your fist group builder**
 
 At this point, we can easily observe that we already implemented one of the metrics we intend to implement in this tutorial: the number of arguments for each method from the analyzed system. The metric has been attached to an _MMethod_ meta-type, an object of this kind representing a method from the system under analysis.
 
@@ -87,7 +87,7 @@ In our concrete case, to get a reference to the _MMethod_ object associated to a
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_3.png)
 
-**Step 7** - Implement the remaining metric
+**Step 7 - Implement the remaining metric**
 
 Now, we can implement the second metric we planed from the beginning. In the _classes_ package create the _AvgNoOfArgumentInMethods_ and annotate it with the _@PropertyComputer_ annotation. It will also have to implement the _IPropertyComputer_ interface. The type of the property will be Double while the property will be associated to the _MClass_ meta-type.
 
@@ -105,7 +105,7 @@ For user interaction reasons, we also implement the ToString property for an MCl
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_3.png)
 
-**Step 8** - Understanding what happens in the background and the advantages
+**Step 8 - Understanding what happens in the background and the advantages**
 
 The actions performed by XCore can be observed in the following figure. During project compilation, XCore captures all the properties, groups and meta-types representing entities involved in the analyses performed by the tool. Next, it generates a meta-model (i.e. types and classes for the modeled entities) and associates the corresponding properties and groups to these meta-types.
 
@@ -121,7 +121,7 @@ Now, you can start seeing at least some of the advantages:
 
 * XCore tries to preserve static typing, it tries to enable a compiler to detect errors in the usage of the meta-types, of their analyses, etc. e.g., i) by specifying the correspondence between the XCore meta-types and the underlying meta-types used to manipulate the source code, XCore generated a proper declaration for the return type of the _getUnderlyingObject_ method ii) attaching an analysis to a meta-type, it ensures that an analysis is performed on the targeted type of entity from the investigated program
  
-**Step 9** - Interacting with the user via the Insider plug-in
+**Step 9 - Interacting with the user via the Insider plug-in**
 
 At this moment the tool is ready to be used. However, it will need a way to interact with the human user. We also provide _Insider_, an Eclipse plugin that enables the interaction with an XCore tool via a dedicated Eclipse view. We emphasize again that _Insider_ usage is not mandatory - it is only a ready-to-use way to interact with your tool.
 Moreover, after your tool is compiled, you do not need the XCore plugin to run your tool (you only need the library we mentioned at the beginning of this tutorial).
@@ -140,7 +140,7 @@ The code required to register _TutotialOne_ to _Insider_ is presented below. The
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/9_2.png)
 
-**Step 10** - Run your tool
+**Step 10 - Run your tool**
 
 Yes. You can now run the tool. Select the _TutorialOne_ project, right-click and select _Run As/Eclipse Appliction_ as in the following figure.
 
