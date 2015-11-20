@@ -77,7 +77,7 @@ First, create a package named _classes_ in the _TutorialOne_ project. In this pa
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_1.png)
 
-Next, go in _Project Properties/XCore_ and define the meta-type based on which we will implement the basic features of an _MClass_ object. As in the previous case, our implementation will be based on JDT and, more precisely, on the _IType_ type provided by the JDT meta-model. After this configuration, clean and rebuild the project (to precisely generate the interface that enables a programmer to access the underlying object of an _MClass_).
+Next, go in _Project Properties/XCore_ and define the meta-type based on which we will implement the basic features of an _MClass_ object. As in the previous case, our implementation will be based on JDT and, more precisely, on the _IType_ type provided by JDT. After this configuration, clean and rebuild the project (to precisely generate the interface that enables a programmer to access the underlying object of an _MClass_).
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_2.png)
 
