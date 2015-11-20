@@ -40,7 +40,7 @@ XCore helps building tools but it does not provide any support for source code f
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/3_1.png)
 
-**Step 4 - Implement the first metric (or, more general, a property computer)**
+**Step 4 - Implement the first metric**
 
 In project _TutorialOne_ create a package _methods_. In this package create a class named _NoOfArguments_ and annotate it with _@PropertyComputer_ provided by XCore. Using the Eclipse sugestions, add the coresponding import. Next, each property computer must implement the _IPropertyComputer_ interface that requires two type parameters: i) the first one specifies the type of the property (in this case Integer because our metric is an integer number) and ii) the second one specifies the type of the model entity to which this metric is associated. We will declare that this type is MMethod. Of course, this type does not exist in your project and Eclipse will emphasize the error. But do not hurry to declare the missing meta-type !
 
