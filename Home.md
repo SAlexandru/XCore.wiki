@@ -10,7 +10,7 @@
 
 * Requirements: Java 1.8, Eclipse Mars
 
-* Procedure: simply copy XCore_version.jar (from _XCore/deploy/plugins/_) and drop it into the _dropins_ folder corresponding to your Eclipse installation folder
+* Procedure: simply copy XCore_x.y.z.jar (from _XCore/deploy/plugins/_) and drop it into the _dropins_ folder corresponding to your Eclipse installation folder
 
 **Tutorials**
 
