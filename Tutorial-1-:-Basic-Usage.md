@@ -61,9 +61,9 @@ Thus, implementing the metric becomes a trivial task (IMethod provides a method 
 
 **Step 5 - Another property**
 
-A property is a generalization of the idea of metric. In other words, it is like a metric but it does not necessary return a number. For instance, in the figure below we show how we added the _ToString_ property to our _MMethod_. It computes the simple name of the modeled method form the investigated system in the form of a String. Please note that this time Eclipse will find the MMethod meta-type :).
+A property is a generalization of the idea of metric. In other words, it is like a metric but it does not necessary return a number. For instance, in the figure below we show how we added the _ToString_ property to our _MMethod_. It computes the simple name of the modeled method form the investigated system in the form of a String. Please note that this time Eclipse will find the _MMethod_ meta-type :).
 
-Note: Please preserve the name of the property exactly because, in this particular case, we want to also override the toString method in the MMethod meta-type since it is used in different places for user readable name of an object.
+Note: Please preserve the name of the property exactly because, in this particular case, we want to also override the _toString_ method in the _MMethod_ meta-type since it is used in different places for user readable name of an object.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/5_1.png)
 
