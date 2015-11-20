@@ -103,7 +103,7 @@ The final implementation of the metric is displayed in the following figure.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_1.png)
 
-For user interaction reasons, we also implement the ToString property for an MClass object. The corresponding code is presented below. After implementing this property, clean and rebuild the entire project.
+For user interaction reasons, we also implement the _ToString_ property for an _MClass_ object. The corresponding code is presented below. After implementing this property, clean and rebuild the entire project.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/7_3.png)
  
@@ -122,13 +122,13 @@ This registration is performed via the _ToolRegistration.getInstance().registerX
 You will have to implement and provide as argument an object of _ToolRegistration.XEntityConverter_ type provided by _Insider_. In the implementation, you must define the _convert_ method that is invoked by _Insider_ when it has to "convert" an _Object_ in the representation used by the tool e.g., to get the _MMethod_ corresponding to a JDT _IMethod_. In general, if a tool does not have a dedicated representation for a particular kind of object, _null_
 is returned by the _convert_ method. Otherwise, the object prepared by the tool factory is returned.
 
-The code required to register _TutotialOne_ to _Insider_ is presented below. The _show_ method from the converter is not implemented and it is let as an exercise. In short, it will be invoked by _Insider_ when the user wants to see the given entity (and thus, an implementation specific action is required based in the used infrastructure for code manipulation).
+The code required to register _TutotialOne_ to _Insider_ is presented below. The _show_ method from the converter is not implemented and it is let as an exercise. In short, it will be invoked by _Insider_ when the user wants to see the given entity (and thus, an implementation specific action is required based in the used infrastructure for code representation).
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/9_2.png)
 
 **Step 9 - Run your tool**
 
-Yes. You can now run the tool. Select the _TutorialOne_ project, right-click and select _Run As/Eclipse Appliction_ as in the following figure.
+Yes. You can now run the tool. Select the _TutorialOne_ project, right-click and select _Run As/Eclipse Application_ as in the following figure.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_1.png)
 
@@ -140,7 +140,7 @@ In the _Package Explorer_ view, select the visual element corresponding to the _
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_3.png)
 
-As an effect, the _Insider_ view must open and its tabel will contain exactly one row in which the _SomeClass_ entity is displayed (together with the value of its ToString property).
+As an effect, the _Insider_ view must open and its table will contain exactly one row in which the _SomeClass_ entity is displayed (together with the value of its _ToString_ property).
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_4.png)
 
@@ -162,8 +162,8 @@ Now, you can start seeing at least some of the advantages:
 
 * The meta-model is automatically generated, freeing the developer of such repetitive implementation actions
 
-* The meta-model is easy to extend e.g., simply add other classes representing groups or properties and XCore will automatically attached them as an operation available on the corresponding meta-type
+* The meta-model is easy to extend e.g., simply add other classes representing groups or properties and XCore will automatically attached them as an operation available on the corresponding meta-type; by simply mentioning a new meta-type name in a property or group, XCore will also generate the required code for that novel type of entity from your model
 
 * Analyses can be reused easily. You can build other analyses involving a meta-type based on its interface operations e.g., we built the average number of parameters at the class level by reusing the number of arguments metric at the method level
 
-* XCore tries to preserve static typing, it tries to enable a compiler to detect errors in the usage of the meta-types, of their analyses, etc. e.g., i) by specifying the correspondence between the XCore meta-types and the underlying meta-types used to manipulate the source code, XCore generated a proper declaration for the return type of the _getUnderlyingObject_ method ii) attaching an analysis to a meta-type, it ensures that an analysis is performed on the targeted type of entity from the investigated program
+* XCore tries to preserve static typing, it tries to enable a compiler to detect errors in the usage of the meta-types, of their analyses, etc. e.g., i) by specifying the correspondence between the XCore meta-types and the underlying types used to parse/represent the source code, XCore generates a type-safe declaration for the return type of the _getUnderlyingObject_ method ii) by attaching an analysis to a meta-type, it ensures that an analysis is performed on the targeted type of entity from the investigated program
