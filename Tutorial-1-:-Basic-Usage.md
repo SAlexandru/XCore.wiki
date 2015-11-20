@@ -50,7 +50,7 @@ Simply clean the project and rebuild it entirely (you can select the _Start a bu
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_2.png)
 
-As we already mentioned, XCore does not provide support for code manipulation because it is not its purpose. However, it provides support to implement the metric on whatever source code manipulation library you want. In this tutorial, we will use JDT and we will specify that an MMethod wraps an IMethod entity from the JDT meta-model. Simply go in _Project Properties/XCore_ and specify that as in the figure below. Next, clean and rebuild the entire project.
+As we already mentioned, XCore does not provide support for code parsing because it is not its purpose. However, it provides support to implement the metric on whatever source code manipulation library you want. In this tutorial, we will use JDT and we will specify that an MMethod wraps an IMethod entity from the JDT meta-model. Simply go in _Project Properties/XCore_ and specify that as in the figure below. Next, clean and rebuild the entire project.
  
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_3.png)
 
@@ -67,7 +67,7 @@ Note: Please preserve the name of the property exactly because, in this particul
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/5_1.png)
 
-**Step 6 - Your fist group builder**
+**Step 6 - Your first group builder**
 
 At this point, we can easily observe that we already implemented one of the metrics we intend to implement in this tutorial: the number of arguments for each method from the analyzed system. The metric has been attached to an _MMethod_ meta-type, an object of this kind representing a method from the system under analysis.
 
