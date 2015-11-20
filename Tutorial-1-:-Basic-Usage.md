@@ -10,7 +10,7 @@ The tool we are going to construct will be an Eclipse plugin. We emphasize that 
 
 Clone the repository and install XCore in Eclipse. The installation is very easy to be performed - see the main [XCore wiki page](https://github.com/SAlexandru/XCore/wiki). For the purpose of this tutorial, please also create a new empty workspace (to avoid unanticipated dependencies) and import the XCoreView (a.k.a. Insider) project into this workspace. The project contains an Eclipse plugin that we built for easy user interaction. Again, in general, it is not mandatory to be used (we simply make use of it in this tutorial). That is why we do not ask to install it in your Eclipse instance.
 
-**Step 2 - General actions**
+**Step 2 - General configurations**
 
 In your workspace, create a _Plug-in Project_ named _TutorialOne_. Create a _lib_ folder in this project and copy the XCoreInterfaces_x.y.z.jar in it. The original file can be found in the _XCore/deploy/lib/_ folder. 
 
