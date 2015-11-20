@@ -42,7 +42,7 @@ XCore helps building tools but it does not provide any support for source code f
 
 **Step 4 - Implement the first metric**
 
-In project _TutorialOne_ create a package _methods_. In this package create a class named _NoOfArguments_ and annotate it with _@PropertyComputer_ provided by XCore. Using the Eclipse suggestions, add the corresponding import. Next, each property computer must implement the _IPropertyComputer_ interface that requires two type parameters: i) the first one specifies the type of the property (in this case Integer because our metric is an integer number) and ii) the second one specifies the type of the model entity to which this metric is associated. We will declare that this meta-type is MMethod. Of course, this type does not exist in your project and Eclipse will emphasize the error. But do not hurry to declare the missing meta-type!
+In project _TutorialOne_ create a package _methods_. In this package create a class named _NoOfArguments_ and annotate it with _@PropertyComputer_ provided by XCore. Using the Eclipse suggestions, add the corresponding import. Next, each property computer must implement the _IPropertyComputer_ interface that requires two type parameters: i) the first one specifies the type of the property (in this case Integer because our metric is an integer number) and ii) the second one specifies the type of the model entity to which this metric is associated. We will declare that this meta-type is MMethod. Of course, this type does not exist in your project and Eclipse will emphasize the error. But do not hurry to declare it!
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_1.png)
 
@@ -50,7 +50,7 @@ Simply clean the project and rebuild it entirely (you can select the _Start a bu
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_2.png)
 
-As we already mentioned, XCore does not provide support for code parsing because it is not its purpose. However, it provides support to implement the metric on whatever source code manipulation library you want. In this tutorial, we will use JDT and we will specify that an MMethod wraps an IMethod entity from the JDT meta-model. Simply go in _Project Properties/XCore_ and specify that as in the figure below. Next, clean and rebuild the entire project.
+As we already mentioned, XCore does not provide support for code parsing because it is not its purpose. However, it provides support to implement the metric on whatever source code manipulation library you want. In this tutorial, we will use JDT and we will specify that an MMethod wraps an IMethod entity from JDT. Simply go in _Project Properties/XCore_ and specify that as in the figure below. Next, clean and rebuild the entire project.
  
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/4_3.png)
 
@@ -61,7 +61,7 @@ Thus, implementing the metric becomes a trivial task (IMethod provides a method 
 
 **Step 5 - Another property**
 
-A property is a generalization of the idea of metric. In other words, it is like a metric but does not necessary return a number. For instance, in the figure below we show how we added the ToString property to our MMethod. It computes the simple name of the modeled method form the investigated system in the form of a String. Please note that this time Eclipse will find the MMethod meta-type :).
+A property is a generalization of the idea of metric. In other words, it is like a metric but it does not necessary return a number. For instance, in the figure below we show how we added the _ToString_ property to our _MMethod_. It computes the simple name of the modeled method form the investigated system in the form of a String. Please note that this time Eclipse will find the MMethod meta-type :).
 
 Note: Please preserve the name of the property exactly because, in this particular case, we want to also override the toString method in the MMethod meta-type since it is used in different places for user readable name of an object.
 
