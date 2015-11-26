@@ -109,7 +109,7 @@ For user interaction reasons, we also implement the _ToString_ property for an _
  
 **Step 8 - Interacting with the user via the Insider plug-in**
 
-At this moment the tool is ready to be used. However, it will need a way to interact with the human user. We also provide _Insider_, an Eclipse plugin that enables the interaction with an XCore tool via a dedicated Eclipse view. We emphasize again that _Insider_ usage is not mandatory - it is only a ready-to-use way to interact with your tool.
+At this moment the tool is almost ready to be used: it still needs a way to interact with the human user. We also provide _Insider_ front-end, an Eclipse plugin that enables the interaction with an XCore tool via a dedicated Eclipse view. We emphasize again that _Insider_ usage is not mandatory - it is only a ready-to-use front-end to interact with your tool.
 Moreover, after your tool is compiled, you do not need the XCore plugin to run your tool (you only need the library we mentioned at the beginning of this tutorial).
 
 In order to use your tool via _Insider_, add an _org.eclipse.ui.startup_ extension to the _TutorialOne_ plugin. To perform this task, go to _MANIFEST.MF/Extensions_ tab. The _Add_ button helps in the selection of the extension. Next, declare the required class.
