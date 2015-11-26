@@ -4,7 +4,7 @@ No, it does not write software analyses for you! This is something you will have
 
 The following figure shows a generic architecture for a software analysis tool. In essence, it has a front-end for user interaction purposes and a back-end used to extract facts (e.g., a source code parser) that are going to be "investigated".
 
-<img src="https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/WhyXCore.png" width="400">
+<img src="https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/WhyXCore.png" align="center" width="400">
 
 
  
