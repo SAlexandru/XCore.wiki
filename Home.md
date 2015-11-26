@@ -3,8 +3,9 @@
 **Repository structure**
 
 * XCore - the actual tool
-* ExampleTool - a demo tool developed using XCore
-* XCoreView - an Eclipse plugin that can be used by other tools for user interaction purposes
+* Docs - several documents and resources used for documentation
+* Util/ExampleTool - a demo tool developed using XCore
+* Util/XCoreView - an Eclipse plugin that can be used by other tools for user interaction purposes
 
 **Install**
 
