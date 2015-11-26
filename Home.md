@@ -4,7 +4,7 @@
 
 * XCore - the actual tool
 * Docs - several documents and resources used for documentation
-* Util/ExampleTool - a demo tool developed using XCore
+* Util/ExampleTool - a demo tool developed using _XCore_
 * Util/XCoreView - an Eclipse plugin that can be used by other tools for user interaction purposes
 
 **Install**
@@ -18,4 +18,4 @@
 * [What does it do?](https://github.com/SAlexandru/XCore/wiki/Why)
 
 **Tutorials**
-* [Tutorial 1](https://github.com/SAlexandru/XCore/wiki/Tutorial-1-:-Basic-Usage) - learn the basic usage of XCore
+* [Tutorial 1](https://github.com/SAlexandru/XCore/wiki/Tutorial-1-:-Basic-Usage) - learn the basic usage of _XCore_
