@@ -19,4 +19,4 @@
 
 **Tutorials**
 * [Tutorial 1](https://github.com/SAlexandru/XCore/wiki/Tutorial-1-:-Basic-Usage) - learn the basic usage of XCore
-* [Tutorial 2](https://github.com/SAlexandru/XCore/wiki/Tutorial-1-:-Basic-Usage) - learn the basic usage of XCore
+* [Tutorial 2](https://youtu.be/hS__IvbJeQk) - a screencast for learning the basic usage of XCore
