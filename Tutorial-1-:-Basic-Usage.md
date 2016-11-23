@@ -69,6 +69,8 @@ Note: Please preserve the name of the property exactly because, in this particul
 
 **Step 6 - Your first group builder**
 
+Note: This has been renamed to **RelationBuilder** in latest XCore version.
+
 At this point, we can easily observe that we already implemented one of the metrics we intend to implement in this tutorial: the number of arguments for each method from the analyzed system. The metric has been attached to an _MMethod_ meta-type, an object of this kind representing a method from the system under analysis.
 
 It is easy to understand that in a similar manner, we need an _MClass_ meta-type to represent each class from the system under investigation and to attach to it the second metric we planned to implement i.e., the average number of arguments declared in a class. However, let us imagine its implementation in a little bit more detail: to calculate it we will have to sum the number of arguments of each method in a class. Based on a previous property computer, we can already compute the number of arguments for an _MMethod_. However, we will not be able to obtain easily all the _MMethod_ objects corresponding to the methods declared in a class (more precisely, in an _MClass_) . 
