@@ -89,7 +89,7 @@ In our concrete case, to get a reference to the _MMethod_ object associated to a
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_3.png)
 
-**Note**: This has been renamed to **RelationBuilder** in latest XCore version.
+**Note**: GroupBuilder has been renamed to **RelationBuilder** in latest XCore version.
 
 **Step 7 - Implement the remaining metric**
 
