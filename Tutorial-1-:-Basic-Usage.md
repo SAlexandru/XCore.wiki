@@ -67,17 +67,15 @@ Note: Please preserve the name of the property exactly because, in this particul
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/5_1.png)
 
-**Step 6 - Your first group builder**
-
-**Note**: This has been renamed to **RelationBuilder** in latest XCore version.
+**Step 6 - Your first relation builder**
 
 At this point, we can easily observe that we already implemented one of the metrics we intend to implement in this tutorial: the number of arguments for each method from the analyzed system. The metric has been attached to an _MMethod_ meta-type, an object of this kind representing a method from the system under analysis.
 
 It is easy to understand that in a similar manner, we need an _MClass_ meta-type to represent each class from the system under investigation and to attach to it the second metric we planned to implement i.e., the average number of arguments declared in a class. However, let us imagine its implementation in a little bit more detail: to calculate it we will have to sum the number of arguments of each method in a class. Based on a previous property computer, we can already compute the number of arguments for an _MMethod_. However, we will not be able to obtain easily all the _MMethod_ objects corresponding to the methods declared in a class (more precisely, in an _MClass_) . 
 
-For this purpose, we can use a _group builder_. In essence, a group is used to model a containment relation between the elements of a meta-model (e.g., an _MClass_ contains _MMethods_) and can be used for various purposes (e.g., navigate through the model elements of a system under investigation).
+For this purpose, we can use a _relation builder_. In essence, a group is used to model a containment relation between the elements of a meta-model (e.g., an _MClass_ contains _MMethods_) and can be used for various purposes (e.g., navigate through the model elements of a system under investigation).
 
-First, create a package named _classes_ in the _TutorialOne_ project. In this package create a class _MethodGroup_ and annotate it with _@GroupBuilder_ annotation provided by XCore. Each group will have to implement the _IGroupBuilder_ interface that will also require two type arguments: i) the type of the elements in the group i.e., in this case, _MMethod_ and ii) the type representing the elements to which the group is attached to i.e., in this case, _MClass_. After importing the required types you will notice that Eclipse will not be able to find any type having the name _MClass_. It is correct because this is the first time we introduce such a kind of elements in our tool. However, cleaning and rebuilding the project will enable XCore to also generate the code of the _MClass_ meta-type.
+First, create a package named _classes_ in the _TutorialOne_ project. In this package create a class _MethodGroup_ and annotate it with _@RelationBuilder_ annotation provided by XCore. Each group will have to implement the _IRelationBuilder_ interface that will also require two type arguments: i) the type of the elements in the group i.e., in this case, _MMethod_ and ii) the type representing the elements to which the group is attached to i.e., in this case, _MClass_. After importing the required types you will notice that Eclipse will not be able to find any type having the name _MClass_. It is correct because this is the first time we introduce such a kind of elements in our tool. However, cleaning and rebuilding the project will enable XCore to also generate the code of the _MClass_ meta-type.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_1.png)
 
@@ -90,6 +88,8 @@ Next, we can start implementing the group. We simply get all the _IMethod_ objec
 In our concrete case, to get a reference to the _MMethod_ object associated to an _IMethod_ we call the _createMMethod_ method of the factory and we pass to it as argument the reference to the _IMethod_ object. Below we present the code of the _MethodGroup_ group builder. Please also note that the actual result will be a _Group_ object whose implementation is also available in the XCore api.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_3.png)
+
+**Note**: This has been renamed to **RelationBuilder** in latest XCore version.
 
 **Step 7 - Implement the remaining metric**
 
