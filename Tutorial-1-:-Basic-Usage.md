@@ -124,7 +124,7 @@ This registration is performed via the _ToolRegistration.getInstance().registerX
 You will have to implement and provide as argument an object of _ToolRegistration.XEntityConverter_ type provided by _Insider_. In the implementation, you must define the _convert_ method that is invoked by _Insider_ when it has to "convert" an _Object_ in the representation used by the tool e.g., to get the _MMethod_ corresponding to a JDT _IMethod_. In general, if a tool does not have a dedicated representation for a particular kind of object, _null_
 is returned by the _convert_ method. Otherwise, the object prepared by the tool factory is returned.
 
-The code required to register _TutotialOne_ to _Insider_ is presented below. The _show_ method from the converter is not implemented and it is left as an exercise. In short, it will be invoked by _Insider_ when the user wants to see the given entity (and thus, an implementation specific action is required based on the used infrastructure for code representation).
+The code required to register _TutotialOne_ to _Insider_ is presented below. (*NOTE*: The _show_ method from the converter is not required anymore in the latest version of XCore).
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/9_2.png)
 
