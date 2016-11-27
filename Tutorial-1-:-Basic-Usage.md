@@ -154,6 +154,8 @@ As a result, the value of the metric should be displayed. Using the pop-up menu 
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_6.png)
 
+**NOTE** - In latest version, ShowWith menu has been generalized with Actions
+
 **Step 10 - Understanding what happens in the background and the advantages**
 
 The actions performed by XCore can be observed in the following figure. During project compilation, XCore captures all the properties, groups and meta-types representing entities involved in the analyses performed by the tool. Next, it generates a meta-model (i.e. types and classes for the modeled entities) and associates the corresponding properties and groups to these meta-types.
