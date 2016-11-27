@@ -69,7 +69,7 @@ Note: Please preserve the name of the property exactly because, in this particul
 
 **Step 6 - Your first group builder**
 
-Note: This has been renamed to **RelationBuilder** in latest XCore version.
+**Note**: This has been renamed to **RelationBuilder** in latest XCore version.
 
 At this point, we can easily observe that we already implemented one of the metrics we intend to implement in this tutorial: the number of arguments for each method from the analyzed system. The metric has been attached to an _MMethod_ meta-type, an object of this kind representing a method from the system under analysis.
 
