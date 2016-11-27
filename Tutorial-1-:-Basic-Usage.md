@@ -152,9 +152,9 @@ Right-click on this row and a pop-up menu will open enabling you to navigate thr
 
 As a result, the value of the metric should be displayed. Using the pop-up menu you can navigate through the model by selecting groups associated to a particular entity. _Enjoy!_ :)
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_6.png)
-
 **NOTE** - In latest version, ShowWith menu has been generalized with Actions
+
+![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_6.png)
 
 **Step 10 - Understanding what happens in the background and the advantages**
 
