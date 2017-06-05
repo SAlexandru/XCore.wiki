@@ -1,4 +1,4 @@
-###XCore - A Tool for Software Analysis Tool Development
+### XCore - A Tool for Software Analysis Tool Development
 
 **Repository structure**
 
