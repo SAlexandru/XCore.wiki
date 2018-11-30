@@ -2,10 +2,9 @@
 
 **Repository structure**
 
-* XCore - the actual tool
-* Docs - several documents and resources used for documentation
-* Util/ExampleTool - a demo tool developed using XCore
-* Util/XCoreView - an Eclipse plugin that can be used by other tools for user interaction purposes
+* ro.lrg.xcore - the actual tool source code
+* ro.lrg.insider - an Eclipse plugin that can be used by other tools for user interaction purposes
+* ro.lrg.exampletool - a demo tool developed using XCore
 
 **Install**
 
