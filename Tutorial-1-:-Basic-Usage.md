@@ -32,9 +32,9 @@ For clarity, please also rename the generated source directory into _metamodel_ 
 
 **Step 3 - Tool specific configurations**
 
-XCore helps building tools but it does not provide any support for source code fact extraction (because it is not its purpose). Since we must compute some metrics for Java code we need a way to be able to analyze/parse Java source code. For this purpose we will use JDT subsystem of Eclipse as a back-end for our tool. In order to be able to access JDT from the tool, we must declare dependencies to it (more precisely to org.eclipse.jdt.core) via MANIFEST.MS/Dependencies. Additionally, our tool will also use the Insider plugin (also named XCoreView) as a front-end (for user interactions). Thus, we must also declare a dependency to it in the same way as in the case of JDT.
+XCore helps building tools but it does not provide any support for source code fact extraction (because it is not its purpose). Since we must compute some metrics for Java code we need a way to be able to analyze/parse Java source code. For this purpose we will use JDT subsystem of Eclipse as a back-end for our tool. In order to be able to access JDT from the tool, we must declare dependencies to it (more precisely to org.eclipse.jdt.core) via MANIFEST.MS/Dependencies. Additionally, our tool will also use the Insider plugin as a front-end (for user interactions). Thus, we must also declare a dependency to it in the same way as in the case of JDT.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/3_1.png)
+[[figures/3.1.png | Other Dependencies]]
 
 **Step 4 - Implement the first metric**
 
