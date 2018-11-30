@@ -5,13 +5,12 @@
 * ro.lrg.xcore - the actual tool source code
 * ro.lrg.insider - an Eclipse plugin that can be used by other tools for user interaction purposes
 * ro.lrg.exampletool - a demo tool developed using XCore
-* latest - the latest build of the plugin
 
 **Install**
 
-* Requirements: Java 1.8, Eclipse Neon (for Java EE Developers)
+* Requirements: Java 1.8, Eclipse Oxygen.3a Release (4.7.3a) 
 
-* Procedure: simply copy XCore_x.y.z.jar (from _XCore/deploy/plugins/_) and drop it into the _dropins_ folder corresponding to your Eclipse installation folder
+* Procedure: simply copy ro.lrg.xcore_x.y.z.jar (from latest folder) and drop it into the _dropins_ folder corresponding to your Eclipse installation folder
 
 **Why?** 
 
