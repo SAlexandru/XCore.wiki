@@ -18,10 +18,6 @@ Open the META-INF/MANIFEST.MF file, and go into the Dependences tab. Next, add a
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_1.png)
 
-Additionally, the library must be also available to this plug-in at runtime. Consequently, add it to the plug-in classpath (via MANIFEST.MF/Runtime/Classpath).
-
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_2.png)
-
 After that, make sure to disable the automatic project building (uncheck the Project/Build Automatically menu item). This is required because XCore does not permit incremental building of a project (you will see later why).
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_3.png)
