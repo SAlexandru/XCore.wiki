@@ -14,7 +14,7 @@ Clone the repository and install XCore in Eclipse. The installation is very easy
 
 **Step 2 - General configurations**
 
-Open the META-INF/MANIFEST.MF file, and go into the Dependences tab. Next, add as imported package the ro.lrg.xcore.metametamodel package.
+Create an Eclipse Plugin project named _TutorialOne_. Open the META-INF/MANIFEST.MF file, and go into the Dependences tab. Next, add as imported package the ro.lrg.xcore.metametamodel package.
 
 [[figures/2.1.png | Set An Imported Package]]
 
