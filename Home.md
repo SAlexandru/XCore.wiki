@@ -10,7 +10,7 @@
 
 * Requirements: Java 1.8, Eclipse Oxygen.3a Release (4.7.3a) 
 
-* Procedure: simply copy ro.lrg.xcore_x.y.z.jar (from _latest_ folder) and drop it into the _dropins_ folder corresponding to your Eclipse installation folder
+* Procedure: simply copy ro.lrg.xcore_x.y.z.jar (from the _latest_ folder) and drop it into the _dropins_ folder corresponding to your Eclipse installation folder
 
 **Why?** 
 
