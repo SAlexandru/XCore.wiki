@@ -14,9 +14,7 @@ Clone the repository and install XCore in Eclipse. The installation is very easy
 
 **Step 2 - General configurations**
 
-In your workspace, create a _Plug-in Project_ named _TutorialOne_. Create a _lib_ folder in this project and copy the XCoreInterfaces_x.y.z.jar in it. The original file can be found in the _XCore/deploy/lib/_ folder. 
-
-Next, add this jar as a library of the _TutorialOne_ project (via Project Properties/Java Build Path/Libraries). 
+Open the META-INF/MANIFEST.MF file, and go into the Dependences tab. Next, add as imported package the ro.lrg.xcore.metametamodel package.
 
 ![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_1.png)
 
