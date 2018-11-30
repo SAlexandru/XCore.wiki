@@ -53,7 +53,7 @@ As we already mentioned, XCore does not provide support for code parsing because
 Next, we can access programmatically the underlying object of an _MMethod_ via the _getUnderlyingObject_ method.
 Thus, implementing the metric becomes a trivial task (_IMethod_ provides a method to determine the number of arguments of the modeled method). Last, but not least, do not forget to document your metric via a document comment attached to the declared class. Clean and rebuild your project.
 
-[[figures/4.4.png | Implement the First Methic]]
+[[figures/4.4.png | Implement the First Metric]]
 
 **Step 5 - Another property**
 
@@ -61,7 +61,7 @@ A property is a generalization of the idea of metric. In other words, it is like
 
 Note: Please preserve the name of the property exactly because, in this particular case, we want to also override the _toString_ method in the _MMethod_ meta-type. Since _toString_ is the Java-way to "convert" an object in an user readable form, it should be clear that a tool front-end (in this case _Insider_) will want to use this method to display information to users. 
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/5_1.png)
+[[figures/5.1.png | Implement Another Property]]
 
 **Step 6 - Your first relation builder**
 
