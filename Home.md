@@ -3,7 +3,7 @@
 **Repository structure**
 
 * ro.lrg.xcore - the actual tool source code
-* ro.lrg.insider - an Eclipse plugin that can be used by other tools for user interaction purposes
+* ro.lrg.insider - an Eclipse plugin that can be used by other XCore-based tools for user interaction purposes
 * ro.lrg.exampletool - a demo tool developed using XCore
 
 **Install**
