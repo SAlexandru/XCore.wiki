@@ -20,7 +20,7 @@ Create an Eclipse Plugin project named _TutorialOne_. Open the META-INF/MANIFEST
 
 After that, make sure to disable the automatic project building (uncheck the Project/Build Automatically menu item). This is required because XCore does not permit incremental building of a project (you will see later why).
 
-![](https://github.com/SAlexandru/XCore/blob/1.2/Docs/Tutorial/One/2_3.png)
+[[figures/2.2.png | Disable Automatic Building]]
 
 Next, make sure that XCore annotation processor is enabled for _TutorialOne_ project (via Project Properties/Java Compiler/Annotation Processing/Factory Path).
 
