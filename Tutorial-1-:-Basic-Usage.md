@@ -16,11 +16,10 @@ Clone the repository and install XCore in Eclipse. The installation is very easy
 
 Open the META-INF/MANIFEST.MF file, and go into the Dependences tab. Next, add as imported package the ro.lrg.xcore.metametamodel package.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_1.png)
 
 After that, make sure to disable the automatic project building (uncheck the Project/Build Automatically menu item). This is required because XCore does not permit incremental building of a project (you will see later why).
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_3.png)
+![](https://github.com/SAlexandru/XCore/blob/1.2/Docs/Tutorial/One/2_3.png)
 
 Next, make sure that XCore annotation processor is enabled for _TutorialOne_ project (via Project Properties/Java Compiler/Annotation Processing/Factory Path).
 
