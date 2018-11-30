@@ -16,7 +16,7 @@ Clone the repository and install XCore in Eclipse. The installation is very easy
 
 Open the META-INF/MANIFEST.MF file, and go into the Dependences tab. Next, add as imported package the ro.lrg.xcore.metametamodel package.
 
-[[figures/2.1.png]]
+[[/figures/2.1.png]]
 
 After that, make sure to disable the automatic project building (uncheck the Project/Build Automatically menu item). This is required because XCore does not permit incremental building of a project (you will see later why).
 
