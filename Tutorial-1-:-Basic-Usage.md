@@ -85,6 +85,8 @@ In our concrete case, to get a reference to the _MMethod_ object associated to a
 
 [[figures/6.3.png | Implement the Relation Builder]]
 
+**NOTE** - Additional dependencies may be required to be declared by the developed plugin in the Dependencies section of the manifest, depending on your particular implementation. In this case a dependency on "org.eclipse.core.runtime" must be added. 
+
 **Step 7 - Implement the remaining metric**
 
 Now, we can implement the second metric we planed from the beginning. In the _classes_ package create the _AvgNoOfArgumentInMethods_ and annotate it with the _@PropertyComputer_ annotation. It will also have to implement the _IPropertyComputer_ interface. The type of the property will be Double while the property will be associated to the _MClass_ meta-type.
