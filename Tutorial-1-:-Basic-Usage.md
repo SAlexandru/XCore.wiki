@@ -73,19 +73,17 @@ For this purpose, we can use a _relation builder_. In essence, a group is used t
 
 First, create a package named _classes_ in the _TutorialOne_ project. In this package create a class _MethodGroup_ and annotate it with _@RelationBuilder_ annotation provided by XCore. Each group will have to implement the _IRelationBuilder_ interface that will also require two type arguments: i) the type of the elements in the group i.e., in this case, _MMethod_ and ii) the type representing the elements to which the group is attached to i.e., in this case, _MClass_. After importing the required types you will notice that Eclipse will not be able to find any type having the name _MClass_. It is correct because this is the first time we introduce such a kind of elements in our tool. However, cleaning and rebuilding the project will enable XCore to also generate the code of the _MClass_ meta-type.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_1.png)
+[[figures/6.1.png | Create a Relation Builder]]
 
 Next, go in _Project Properties/XCore_ and define the type based on which we will implement the basic features of an _MClass_ object. As in the previous case, our implementation will be based on JDT and, more precisely, on the _IType_ type provided by JDT. After this configuration, clean and rebuild the project (to precisely generate the interface that enables a programmer to access the underlying object of an _MClass_).
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_2.png)
+[[figures/6.2.png | Associate MClass with MMethod]]
 
 Next, we can start implementing the group. We simply get all the _IMethod_ objects from the _IType_ associated to the current _MClass_ and we "transform" them into _MMethod_ objects. To perform this "transformation", XCore automatically generates a singleton abstract factory. It can be accessed via the _Factory.getInstance()_ reference and it provides a _createMetaTypeName_ method for each XCore generated meta-type. Each of these create methods will take as argument a reference to the underlying object of the created entity.
 
 In our concrete case, to get a reference to the _MMethod_ object associated to an _IMethod_ we call the _createMMethod_ method of the factory and we pass to it as argument the reference to the _IMethod_ object. Below we present the code of the _MethodGroup_ group builder. Please also note that the actual result will be a _Group_ object whose implementation is also available in the XCore api.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/6_3.png)
-
-**Note**: GroupBuilder has been renamed to **RelationBuilder** in latest XCore version.
+[[figures/6.3.png | Implement the Relation Builder]]
 
 **Step 7 - Implement the remaining metric**
 
