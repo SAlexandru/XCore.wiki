@@ -6,7 +6,6 @@ The following figure shows a generic architecture for a software analysis tool. 
 
 <img src="https://github.com/SAlexandru/XCore/blob/1.2/Docs/Tutorial/WhyXCore.png" align="middle" width="400">
 
-{empty} +
 The facts captured by the tool represent a model of the investigated application. At the source code level (i.e., in the tool source code), this model is described in the form of a meta-model. All the concrete analyzes from the tool will use information from the model and will be implemented around the structure of the meta-model.
 
 XCore helps you organize the internals of your tool. You will not have to manually implement the meta-model because XCore will automatically generate it. Additionally, XCore will organize the analyses around the meta-model to enable simple reuse, extensibility and safe usage.
