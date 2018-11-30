@@ -24,11 +24,11 @@ After that, make sure to disable the automatic project building (uncheck the Pro
 
 Next, make sure that XCore annotation processor is enabled for _TutorialOne_ project (via Project Properties/Java Compiler/Annotation Processing/Factory Path).
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_4.png)
+[[figures/2.3.png | Enable XCore Annotation Processor]]
 
 For clarity, please also rename the generated source directory into _metamodel_ (via Project Properties/Java Compiler/Annotation Processing).
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/2_5.png)
+[[figures/2.4.png | Rename Generated Folder]]
 
 **Step 3 - Tool specific configurations**
 
