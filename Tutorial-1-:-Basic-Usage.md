@@ -123,7 +123,7 @@ The code required to register _TutotialOne_ to _Insider_ is presented below.
 
 [[figures/8.2.png | Tool Registration]]
 
-We mention that actions can be declared for meta-types as in the figure below, to enable the user to perform various activities over these types e.g., one the corresponding entity into the Eclipse editor
+We mention that actions can be declared for meta-types as in the figure below, to enable the user to perform various activities over these types e.g., open the corresponding entity into the Eclipse editor
 
 [[figures/8.3.png | An Action]]
 
