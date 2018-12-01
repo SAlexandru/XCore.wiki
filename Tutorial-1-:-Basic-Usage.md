@@ -143,11 +143,11 @@ As an effect, the _Insider_ view must open and its table will contain exactly on
 
 Right-click on this row and a pop-up menu will open enabling you to navigate through the properties, groups and actions corresponding to the type of that entity. In particular, you will probably be interested in seeing the values of your _AvgNoOfArgumentsInMethods_ metric / property. Select it as in the next figure.
 
-![[figures/9.5.png | See a Metric Menu]]
+[[figures/9.5.png | See a Metric Menu]]
 
 As a result, the value of the metric should be displayed. Using the pop-up menu you can navigate through the model by selecting groups associated to a particular entity. _Enjoy!_ :)
 
-![[figures/9.6.png | See a Metric]]
+[[figures/9.6.png | See a Metric]]
 
 **Step 10 - Understanding what happens in the background and the advantages**
 
