@@ -143,17 +143,17 @@ As an effect, the _Insider_ view must open and its table will contain exactly on
 
 Right-click on this row and a pop-up menu will open enabling you to navigate through the properties, groups and actions corresponding to the type of that entity. In particular, you will probably be interested in seeing the values of your _AvgNoOfArgumentsInMethods_ metric / property. Select it as in the next figure.
 
-![[figures/9.5.png | See a Metric Menu]]
+[[figures/9.5.png | See a Metric Menu]]
 
 As a result, the value of the metric should be displayed. Using the pop-up menu you can navigate through the model by selecting groups associated to a particular entity. _Enjoy!_ :)
 
-![[figures/9.6.png | See a Metric]]
+[[figures/9.6.png | See a Metric]]
 
 **Step 10 - Understanding what happens in the background and the advantages**
 
-The actions performed by XCore can be observed in the following figure. During project compilation, XCore captures all the properties, groups and meta-types representing entities involved in the analyses performed by the tool. Next, it generates a meta-model (i.e. types and classes for the modeled entities) and associates the corresponding properties and groups to these meta-types.
+The actions performed by XCore can be observed in the following figure. During project compilation, XCore captures all the properties, groups, actions and meta-types representing entities involved in the analyses performed by the tool. Next, it generates a meta-model (i.e. types and classes for the modeled entities) and associates the corresponding properties and groups to these meta-types.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/8_1.png)
+[[figures/10.1.png | The MetaModel]]
 
 Now, you can start seeing at least some of the advantages:
 
