@@ -95,15 +95,15 @@ It is important to mention that in order to implement this metric **we can reuse
 
 Similarly, please note that **the interface of an _MMethod_ provides a method named _noOfArguments_**. As can be seen in the following figure, Eclipse is also able to find that method and, additionally, it also displays to the developer the documentation associated to the implementation of the _NoOfArguments_ property computer :).
 
-[[figures/7.1.png | Implement the Second Metric Reusing Analyses]
+[[figures/7.1.png | Implement the Second Metric Reusing Analyses]]
 
 The final implementation of the metric is displayed in the following figure.
 
-[[figures/7.2.png | Implement the Second Metric]
+[[figures/7.2.png | Implement the Second Metric]]
 
 For user interaction reasons, we also implement the _ToString_ property for an _MClass_ object. The corresponding code is presented below. After implementing this property, clean and rebuild the entire project.
 
-[[figures/7.3.png | Implement the ToString Property For Classes]
+[[figures/7.3.png | Implement the ToString Property For Classes]]
  
 **Step 8 - Interacting with the user via the Insider plug-in**
 
