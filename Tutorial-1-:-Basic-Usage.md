@@ -127,29 +127,27 @@ The code required to register _TutotialOne_ to _Insider_ is presented below.
 
 Yes. You can now run the tool. Select the _TutorialOne_ project, right-click and select _Run As/Eclipse Application_ as in the following figure.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_1.png)
+[[figures/9.1.png | Run]]
 
 A new Eclipse instance will start (probably with an empty workspace). In this "novel" Eclipse, create an _Eval_ project as in the figure below. We added to it a class named _SomeClass_ having one no-arg constructor and another method with one argument.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_2.png)
+[[figures/9.2.png | Analyzed System]]
 
 In the _Package Explorer_ view, select the visual element corresponding to the _SomeClass_ class and right-click on it. The displayed pop-up menu must have an entry named _Browse in Insider_ as in the next figure. Click on that menu entry.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_3.png)
+[[figures/9.3.png | Browse Menu]]
 
 As an effect, the _Insider_ view must open and its table will contain exactly one row in which the _SomeClass_ entity is displayed (together with the value of its _ToString_ property).
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_4.png)
+[[figures/9.4.png | Browse]]
 
-Right-click on this row and a pop-up menu will open enabling you to navigate through the properties and groups corresponding to the type of that entity. In particular, you will probably be interested in seeing the values of your _AvgNoOfArgumentsInMethods_ metric / property. Select it as in the next figure.
+Right-click on this row and a pop-up menu will open enabling you to navigate through the properties, groups and actions corresponding to the type of that entity. In particular, you will probably be interested in seeing the values of your _AvgNoOfArgumentsInMethods_ metric / property. Select it as in the next figure.
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_5.png)
+![[figures/9.5.png | See a Metric Menu]]
 
 As a result, the value of the metric should be displayed. Using the pop-up menu you can navigate through the model by selecting groups associated to a particular entity. _Enjoy!_ :)
 
-**NOTE** - In latest version, ShowWith menu has been generalized with Actions
-
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/10_6.png)
+![[figures/9.6.png | See a Metric]]
 
 **Step 10 - Understanding what happens in the background and the advantages**
 
