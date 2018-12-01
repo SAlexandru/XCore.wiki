@@ -107,12 +107,11 @@ For user interaction reasons, we also implement the _ToString_ property for an _
  
 **Step 8 - Interacting with the user via the Insider plug-in**
 
-At this moment the tool is almost ready to be used: it still needs a way to interact with the human user. We also provide _Insider_ front-end, an Eclipse plugin that enables the interaction with an XCore tool via a dedicated Eclipse view. We emphasize again that _Insider_ usage is not mandatory - it is only a ready-to-use front-end to interact with your tool.
-Moreover, after your tool is compiled, you do not need the XCore plugin to run your tool (you only need the library we mentioned at the beginning of this tutorial).
+At this moment the tool is almost ready to be used: it still needs a way to interact with the human user. We also provide _Insider_ front-end, an Eclipse plugin that enables the interaction with an XCore tool via a dedicated Eclipse view. We emphasize again that _Insider_ usage is not mandatory - it is only a ready-to-use front-end to interact with your tool. Moreover, after your tool is compiled, you do not need the XCore plugin to run your tool (you only need the Insider plugin or you need to extract in a separate jar the lib code defined by XCore, already present in Insider).
 
 In order to use your tool via _Insider_, add an _org.eclipse.ui.startup_ extension to the _TutorialOne_ plugin. To perform this task, go to _MANIFEST.MF/Extensions_ tab. The _Add_ button helps in the selection of the extension. Next, declare the required class.
  
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/9_1.png)
+[[figures/8.1.png | Declare The StartUp]]
 
 The extension is used to automatically register _TutorialOne_ tool in the _Insider_ plugin when Eclipse starts.
 This registration is performed via the _ToolRegistration.getInstance().registerXEntityConverter_ method. 
@@ -120,9 +119,9 @@ This registration is performed via the _ToolRegistration.getInstance().registerX
 You will have to implement and provide as argument an object of _ToolRegistration.XEntityConverter_ type provided by _Insider_. In the implementation, you must define the _convert_ method that is invoked by _Insider_ when it has to "convert" an _Object_ in the representation used by the tool e.g., to get the _MMethod_ corresponding to a JDT _IMethod_. In general, if a tool does not have a dedicated representation for a particular kind of object, _null_
 is returned by the _convert_ method. Otherwise, the object prepared by the tool factory is returned.
 
-The code required to register _TutotialOne_ to _Insider_ is presented below. (**NOTE**: The _show_ method from the converter is not required anymore in the latest version of XCore).
+The code required to register _TutotialOne_ to _Insider_ is presented below. 
 
-![](https://github.com/SAlexandru/XCore/blob/master/Docs/Tutorial/One/9_2.png)
+[[figures/8.2.png | Tool Registration]]
 
 **Step 9 - Run your tool**
 
