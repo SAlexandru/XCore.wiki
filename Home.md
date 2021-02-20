@@ -22,5 +22,6 @@
 
 **Known Usages**
 
-1. [ViMC -- Interactive Tool for Measuring Software Applications](https://ieeexplore.ieee.org/abstract/document/8540773?casa_token=MyGvFBDEtGoAAAAA:R6mT60hb1OYNC-jY8EZ6Aju2fNlFbIa2jg5dtXmEy_Gd3EaJhNcN4MiPthLpFiZ_3SstFnS_wCM)
+* [Optional Analyser](https://github.com/EduardToth/OptionalAnalizer) 2021 
+* [ViMC -- Interactive Tool for Measuring Software Applications](https://ieeexplore.ieee.org/abstract/document/8540773?casa_token=MyGvFBDEtGoAAAAA:R6mT60hb1OYNC-jY8EZ6Aju2fNlFbIa2jg5dtXmEy_Gd3EaJhNcN4MiPthLpFiZ_3SstFnS_wCM) (2018)
 
